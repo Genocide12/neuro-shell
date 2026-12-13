@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Лёгкая оболочка чата для OpenAI-совместимых API с потоковой генерацией, историей, вложениями и настольной интеграцией.
+
+**EN.** Lightweight chat shell for OpenAI-compatible APIs with streaming, history, attachments and desktop integration.
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/neuro-shell) · [Открыть / Open](https://genocide12.github.io/neuro-shell/)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 # NeuroShell
 
 **Лёгкая оболочка чата для OpenAI-совместимых API.** Один HTML-интерфейс, потоковая генерация, история чатов, вложения, предпросмотр HTML-артефактов, локальные файловые инструменты в настольной версии и интеграция с GitHub.
